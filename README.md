@@ -24,8 +24,7 @@ I'm a 2nd-year **Computer Science & Engineering** undergrad at **VIT Vellore**, 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-### Featured Projects (In Progress & Upcoming)
-- **Campus Placement Portal** — Full-stack Flask + SQL web app with automated eligibility rules and interview scheduling
-- **Adaptive Traffic Signal AI** — Multi-lane real-time vehicle density estimation and dynamic signal control using YOLOv8 & OpenCV
-- **Industrial Predictive Maintenance System** — ESP32 multi-sensor condition monitoring over MQTT
-- **VIT CGPA Calculator** — Java utility for academic GPA/CGPA tracking
+### Projects
+- [**VIT CGPA Calculator**](https://github.com/Saatwikraj/VIT_CGPA) — Java utility for calculating semester GPA and cumulative CGPA
+
+*More projects across Computer Vision, Embedded IoT, and Full-Stack Web Development coming soon as I build and document them.*
